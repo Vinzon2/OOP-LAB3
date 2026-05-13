@@ -2,7 +2,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-/**
+/** 
  * Entry point for the <strong>Dice Battle Arena</strong>.
  *
  * <p>This driver class:
@@ -54,7 +54,7 @@ public class Main {
     // ---------------------------------------------------------------
 
     /**
-     * Starts the Dice Battle Arena.
+     * Starts the Dice Battle Arena mga mego.
      *
      * @param args command-line arguments (not used)
      */
